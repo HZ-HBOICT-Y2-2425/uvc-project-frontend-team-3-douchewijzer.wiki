@@ -14,4 +14,4 @@ In our backend we work with
 Our goal is to make an app that reduces CO2 output
 
 ## New testers: 
-first of all thank you fot testing our app
+first of all thank you for testing our app. To test this app you will need to follow the frontend and backend instructions above to open the app. You will find the backend repository here: https://github.com/HZ-HBOICT-Y2-2425/uvc-project-backend-team-3-douchewijzer. Please try to use the app without help and write down any feedback you might have. When you are done, please send the feedback to one of our groupmembers. 
